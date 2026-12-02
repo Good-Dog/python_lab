@@ -57,7 +57,7 @@ def main():
     rows = []
     rows.extend(bench_sorts())
     rows.extend(bench_search())
-    write_csv(rows, "data/lab_07/bench.csv", header)
+    write_csv(rows, "data/lab07/bench.csv", header)
     print(f"{'Task':<7}  {'Length':<6}  {'Method':<18}  {'Time'}")
     for task, leng, meth, time in rows:
         print(f"{task:<7}  {leng:<6}  {meth:<18}  {time}")
