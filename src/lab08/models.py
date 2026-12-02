@@ -77,7 +77,7 @@ def format_student(rec):
 
 if __name__ == "__main__":
     try:
-        student = make_student("Комаров Алексей Андреевич", "2008-05-28", "БИВТ-26-6-4", 4.2)
+        student = make_student("Комаров Алексей Андреевич", "2008-05-28", "БИВТ-26-6-4", 5)
     except ValueError as e: 
         print(f"Ошибка: {e}")
         raise SystemExit(1)
