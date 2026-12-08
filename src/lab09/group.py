@@ -16,7 +16,7 @@ def load_students(path) -> list[dict]:
     ensure_storage(path)
     students=[]
 
-    with Path(path).open('r',newline='',encoding='utf-8') as f:
+    with Path(path).open('r', newline='', encoding='utf-8') as f:
         reader = csv.DictReader(f)
 
         if reader.fieldnames is None:
@@ -37,11 +37,11 @@ def load_students(path) -> list[dict]:
                 raise ValueError(f"строка {i}: {e}") from e
     return students
 
-def save_students(path,students):
+def save_students(path, students):
     path=Path(path)
     ensure_parent_dir(path)
 
-    with path.open('w',newline='',encoding='utf-8') as f:
+    with path.open('w',  newline='', encoding='utf-8') as f:
         writer = csv.DictWriter(f,fieldnames=header)
         writer.writeheader()
         writer.writerows(students)
@@ -72,7 +72,7 @@ def remove_student(path, fio:str) -> int:
     kept = [s for s in students if s['fio']!=fio]
     removed = len(students) - len(kept)
     if removed:
-        save_students(path,kept)
+        save_students(path, kept)
     return removed
 
 def update_student(path, fio: str, **fields) -> bool:
