@@ -4,6 +4,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent.parent.parent))
 from src.lab08.models import make_student, format_student
 from src.lab09.group import ensure_storage, add_student, list_students, find_students, remove_student, update_student
+file = 'data/lab09/students.csv'
 
 def fail(message):
     print(f"Ошибка: {message}", file=sys.stderr)
@@ -11,7 +12,7 @@ def fail(message):
 
 def main():
     common = argparse.ArgumentParser(add_help=False)
-    common.add_argument('--db', default='data/lab09/students.csv', help=f'путь к csv-хранилищу, по умолчанию: {'data/lab09/students.csv'}')
+    common.add_argument('--db', default=file, help=f'путь к csv-хранилищу, по умолчанию: {file}')
 
     parser = argparse.ArgumentParser(description="Утилита для хранилища студентов (CSV)")
     sub = parser.add_subparsers(dest="cmd")
