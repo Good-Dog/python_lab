@@ -26,6 +26,11 @@
 <img width="2160" height="100" alt="list" src="https://github.com/user-attachments/assets/7977b3aa-8c4c-4089-9061-5d19637b28e7" />
 <img width="2144" height="74" alt="update" src="https://github.com/user-attachments/assets/3348b157-7ef4-4a67-80b9-a1b27bfd4d3d" />
 <img width="2152" height="174" alt="remove" src="https://github.com/user-attachments/assets/0130ec00-a531-40a0-963c-6e523c96b6a0" />
+
 ### Итог
 <img width="1296" height="246" alt="image" src="https://github.com/user-attachments/assets/dc98efc0-e3c6-486c-99ed-454099ccb6da" />
+
+### Ошибка
+<img width="2160" height="102" alt="error_gpa" src="https://github.com/user-attachments/assets/1fdcdafe-cd5d-4d07-9b35-aab6954037d8" />
+
 
